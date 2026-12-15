@@ -1,0 +1,4 @@
+gray_thresh: 60
+light_min_ratio: 0.15
+light_max_ratio: 7.0
+max_angle_diff: 25.0
